@@ -1,0 +1,8 @@
+aap26_instance.yaml
+aap24_instance.yaml
+aap24_subscription.yaml
+dbchecker.yaml
+ocp_secrets.yaml
+.ansible
+*.log
+*.pdf
